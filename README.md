@@ -1,5 +1,5 @@
-## Hi there View my Portfolio : https://rahuldon12345-dot.github.io/biography/👋
-
+## Hi there 👋
+## View my Portfolio : https://rahuldon12345-dot.github.io/biography/
 <!--
 **rahuldon12345-dot/rahuldon12345-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
